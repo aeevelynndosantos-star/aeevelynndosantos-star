@@ -173,8 +173,6 @@ STATUS........ ONLINE & CREATING
 
 <div align="center">
 
-<img src="assets/titulos/system-status.svg" alt="System status"/>
-
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=160&color=0:FF69B4,50:6D28D9,100:0D1117"/>
 
 **Thanks for visiting!**
