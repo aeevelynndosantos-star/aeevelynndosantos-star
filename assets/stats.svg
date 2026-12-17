@@ -7,7 +7,7 @@
 <text x="28" y="98" font-family="'Cascadia Mono','SF Mono',Consolas,'DejaVu Sans Mono',monospace" font-size="13" fill="#9a8fc0">Estrelas</text>
 <text x="250" y="98" text-anchor="end" font-family="'Cascadia Mono','SF Mono',Consolas,'DejaVu Sans Mono',monospace" font-size="13" font-weight="700" fill="#e9ddff">0</text>
 <text x="28" y="128" font-family="'Cascadia Mono','SF Mono',Consolas,'DejaVu Sans Mono',monospace" font-size="13" fill="#9a8fc0">Commits (2026)</text>
-<text x="250" y="128" text-anchor="end" font-family="'Cascadia Mono','SF Mono',Consolas,'DejaVu Sans Mono',monospace" font-size="13" font-weight="700" fill="#e9ddff">31</text>
+<text x="250" y="128" text-anchor="end" font-family="'Cascadia Mono','SF Mono',Consolas,'DejaVu Sans Mono',monospace" font-size="13" font-weight="700" fill="#e9ddff">33</text>
 <text x="28" y="158" font-family="'Cascadia Mono','SF Mono',Consolas,'DejaVu Sans Mono',monospace" font-size="13" fill="#9a8fc0">Pull requests</text>
 <text x="250" y="158" text-anchor="end" font-family="'Cascadia Mono','SF Mono',Consolas,'DejaVu Sans Mono',monospace" font-size="13" font-weight="700" fill="#e9ddff">0</text>
 <text x="28" y="188" font-family="'Cascadia Mono','SF Mono',Consolas,'DejaVu Sans Mono',monospace" font-size="13" fill="#9a8fc0">Issues</text>
@@ -15,8 +15,8 @@
 <text x="28" y="218" font-family="'Cascadia Mono','SF Mono',Consolas,'DejaVu Sans Mono',monospace" font-size="13" fill="#9a8fc0">Repositórios</text>
 <text x="250" y="218" text-anchor="end" font-family="'Cascadia Mono','SF Mono',Consolas,'DejaVu Sans Mono',monospace" font-size="13" font-weight="700" fill="#e9ddff">5</text>
 <circle cx="350" cy="132" r="40" fill="none" stroke="#1e1535" stroke-width="5"/>
-<circle cx="350" cy="132" r="40" fill="none" stroke="#C084FC" stroke-width="5" stroke-linecap="round" stroke-dasharray="238.8 251.3" transform="rotate(-90 350 132)"/>
-<g fill="#e9ddff"><path transform="translate(338.62 141.00) scale(0.02600)" d="M250 0V-125H125V-500H250V-625H625V-500H750V-375H500V-500H375V-125H500V-250H750V-125H625V0Z"/></g>
+<circle cx="350" cy="132" r="40" fill="none" stroke="#C084FC" stroke-width="5" stroke-linecap="round" stroke-dasharray="10.1 251.3" transform="rotate(-90 350 132)"/>
+<g fill="#e9ddff"><path transform="translate(325.12 141.00) scale(0.02600)" d="M250 0V-125H125V-500H250V-625H625V-500H750V-375H500V-500H375V-125H500V-250H750V-125H625V0Z"/><path transform="translate(348.88 141.00) scale(0.02600)" d="M375 0V-250H125V-375H375V-625H625V-375H875V-250H625V0Z"/></g>
 <g fill="#C084FC"><path transform="translate(488.00 42.00) scale(0.01400)" d="M125 0V-625H375V-125H625V0Z"/><path transform="translate(501.50 42.00) scale(0.01400)" d="M125 0V-625H375V0Z"/><path transform="translate(511.50 42.00) scale(0.01400)" d="M125 0V-625H375V-500H500V-375H625V-625H875V0H625V-125H500V-250H375V0Z"/><path transform="translate(528.50 42.00) scale(0.01400)" d="M250 0V-125H125V-500H250V-625H750V-500H375V-125H500V-375H750V-125H625V0Z"/><path transform="translate(543.75 42.00) scale(0.01400)" d="M250 0V-125H125V-625H375V-125H500V-625H750V-125H625V0Z"/><path transform="translate(559.00 42.00) scale(0.01400)" d="M125 0V-500H250V-625H625V-500H750V0H500V-250H375V0ZM375 -375H500V-495H375Z"/><path transform="translate(574.25 42.00) scale(0.01400)" d="M250 0V-125H125V-500H250V-625H750V-500H375V-125H500V-375H750V-125H625V0Z"/><path transform="translate(589.50 42.00) scale(0.01400)" d="M125 0V-625H625V-500H375V-375H625V-250H375V-125H625V0Z"/><path transform="translate(603.00 42.00) scale(0.01400)" d="M125 0V-625H375V-500H500V-375H625V-625H875V0H625V-125H500V-250H375V0Z"/><path transform="translate(620.00 42.00) scale(0.01400)" d="M125 0V-125H500V-250H250V-375H125V-500H250V-625H750V-500H375V-375H625V-250H750V-125H625V0Z"/></g>
 <clipPath id="b"><rect x="488" y="66" width="384" height="10" rx="5"/></clipPath>
 <rect x="488" y="66" width="384" height="10" rx="5" fill="#1e1535"/>
