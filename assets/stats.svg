@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="250" viewBox="0 0 900 250">
+<title>Estatisticas do GitHub de Evelyn dos Santos</title>
+<rect x="0.5" y="0.5" width="440" height="249" rx="10" fill="#0d1117" stroke="#2e1a4f"/>
+<rect x="459.5" y="0.5" width="440" height="249" rx="10" fill="#0d1117" stroke="#2e1a4f"/>
+<g fill="#C084FC"><path transform="translate(28.00 42.00) scale(0.01400)" d="M250 0V-125H125V-500H250V-625H750V-500H375V-125H500V-375H750V-125H625V0Z"/><path transform="translate(43.25 42.00) scale(0.01400)" d="M125 0V-625H375V0Z"/><path transform="translate(53.25 42.00) scale(0.01400)" d="M250 0V-500H125V-625H625V-500H500V0Z"/><path transform="translate(66.75 42.00) scale(0.01400)" d="M125 0V-625H375V-375H500V-625H750V0H500V-250H375V0Z"/><path transform="translate(82.00 42.00) scale(0.01400)" d="M250 0V-125H125V-625H375V-125H500V-625H750V-125H625V0Z"/><path transform="translate(97.25 42.00) scale(0.01400)" d="M125 0V-625H625V-500H750V-125H625V0ZM375 -375H495V-500H375ZM375 -125H495V-250H375Z"/><path transform="translate(122.50 42.00) scale(0.01400)" d="M125 0V-125H500V-250H250V-375H125V-500H250V-625H750V-500H375V-375H625V-250H750V-125H625V0Z"/><path transform="translate(137.75 42.00) scale(0.01400)" d="M250 0V-500H125V-625H625V-500H500V0Z"/><path transform="translate(151.25 42.00) scale(0.01400)" d="M125 0V-500H250V-625H625V-500H750V0H500V-250H375V0ZM375 -375H500V-495H375Z"/><path transform="translate(166.50 42.00) scale(0.01400)" d="M250 0V-500H125V-625H625V-500H500V0Z"/><path transform="translate(180.00 42.00) scale(0.01400)" d="M125 0V-125H500V-250H250V-375H125V-500H250V-625H750V-500H375V-375H625V-250H750V-125H625V0Z"/></g>
+<text x="28" y="64" font-family="'Cascadia Mono','SF Mono',Consolas,'DejaVu Sans Mono',monospace" font-size="12" fill="#9a8fc0">Evelyn dos Santos</text>
+<text x="28" y="98" font-family="'Cascadia Mono','SF Mono',Consolas,'DejaVu Sans Mono',monospace" font-size="13" fill="#9a8fc0">Estrelas</text>
+<text x="250" y="98" text-anchor="end" font-family="'Cascadia Mono','SF Mono',Consolas,'DejaVu Sans Mono',monospace" font-size="13" font-weight="700" fill="#e9ddff">0</text>
+<text x="28" y="128" font-family="'Cascadia Mono','SF Mono',Consolas,'DejaVu Sans Mono',monospace" font-size="13" fill="#9a8fc0">Commits (2026)</text>
+<text x="250" y="128" text-anchor="end" font-family="'Cascadia Mono','SF Mono',Consolas,'DejaVu Sans Mono',monospace" font-size="13" font-weight="700" fill="#e9ddff">9</text>
+<text x="28" y="158" font-family="'Cascadia Mono','SF Mono',Consolas,'DejaVu Sans Mono',monospace" font-size="13" fill="#9a8fc0">Pull requests</text>
+<text x="250" y="158" text-anchor="end" font-family="'Cascadia Mono','SF Mono',Consolas,'DejaVu Sans Mono',monospace" font-size="13" font-weight="700" fill="#e9ddff">0</text>
+<text x="28" y="188" font-family="'Cascadia Mono','SF Mono',Consolas,'DejaVu Sans Mono',monospace" font-size="13" fill="#9a8fc0">Issues</text>
+<text x="250" y="188" text-anchor="end" font-family="'Cascadia Mono','SF Mono',Consolas,'DejaVu Sans Mono',monospace" font-size="13" font-weight="700" fill="#e9ddff">0</text>
+<text x="28" y="218" font-family="'Cascadia Mono','SF Mono',Consolas,'DejaVu Sans Mono',monospace" font-size="13" fill="#9a8fc0">Repositórios</text>
+<text x="250" y="218" text-anchor="end" font-family="'Cascadia Mono','SF Mono',Consolas,'DejaVu Sans Mono',monospace" font-size="13" font-weight="700" fill="#e9ddff">5</text>
+<circle cx="350" cy="132" r="40" fill="none" stroke="#1e1535" stroke-width="5"/>
+<circle cx="350" cy="132" r="40" fill="none" stroke="#C084FC" stroke-width="5" stroke-linecap="round" stroke-dasharray="100.5 251.3" transform="rotate(-90 350 132)"/>
+<g fill="#e9ddff"><path transform="translate(338.62 141.00) scale(0.02600)" d="M250 0V-125H125V-500H250V-625H625V-500H750V-375H500V-500H375V-125H500V-250H750V-125H625V0Z"/></g>
+<g fill="#C084FC"><path transform="translate(488.00 42.00) scale(0.01400)" d="M125 0V-625H375V-125H625V0Z"/><path transform="translate(501.50 42.00) scale(0.01400)" d="M125 0V-625H375V0Z"/><path transform="translate(511.50 42.00) scale(0.01400)" d="M125 0V-625H375V-500H500V-375H625V-625H875V0H625V-125H500V-250H375V0Z"/><path transform="translate(528.50 42.00) scale(0.01400)" d="M250 0V-125H125V-500H250V-625H750V-500H375V-125H500V-375H750V-125H625V0Z"/><path transform="translate(543.75 42.00) scale(0.01400)" d="M250 0V-125H125V-625H375V-125H500V-625H750V-125H625V0Z"/><path transform="translate(559.00 42.00) scale(0.01400)" d="M125 0V-500H250V-625H625V-500H750V0H500V-250H375V0ZM375 -375H500V-495H375Z"/><path transform="translate(574.25 42.00) scale(0.01400)" d="M250 0V-125H125V-500H250V-625H750V-500H375V-125H500V-375H750V-125H625V0Z"/><path transform="translate(589.50 42.00) scale(0.01400)" d="M125 0V-625H625V-500H375V-375H625V-250H375V-125H625V0Z"/><path transform="translate(603.00 42.00) scale(0.01400)" d="M125 0V-625H375V-500H500V-375H625V-625H875V0H625V-125H500V-250H375V0Z"/><path transform="translate(620.00 42.00) scale(0.01400)" d="M125 0V-125H500V-250H250V-375H125V-500H250V-625H750V-500H375V-375H625V-250H750V-125H625V0Z"/></g>
+<clipPath id="b"><rect x="488" y="66" width="384" height="10" rx="5"/></clipPath>
+<rect x="488" y="66" width="384" height="10" rx="5" fill="#1e1535"/>
+<g clip-path="url(#b)">
+<rect x="488.00" y="66" width="232.08" height="10" fill="#C084FC"/>
+<rect x="719.58" y="66" width="84.32" height="10" fill="#7c3aed"/>
+<rect x="803.40" y="66" width="61.38" height="10" fill="#ff69b4"/>
+<rect x="864.28" y="66" width="8.06" height="10" fill="#a78bfa"/>
+<rect x="871.84" y="66" width="0.66" height="10" fill="#4c2a85"/>
+</g>
+<circle cx="493" cy="116" r="4" fill="#C084FC"/>
+<text x="506" y="120" font-family="'Cascadia Mono','SF Mono',Consolas,'DejaVu Sans Mono',monospace" font-size="13" fill="#e9ddff">JavaScript</text>
+<text x="658" y="120" text-anchor="end" font-family="'Cascadia Mono','SF Mono',Consolas,'DejaVu Sans Mono',monospace" font-size="12" fill="#9a8fc0">60.3%</text>
+<circle cx="683" cy="116" r="4" fill="#7c3aed"/>
+<text x="696" y="120" font-family="'Cascadia Mono','SF Mono',Consolas,'DejaVu Sans Mono',monospace" font-size="13" fill="#e9ddff">CSS</text>
+<text x="848" y="120" text-anchor="end" font-family="'Cascadia Mono','SF Mono',Consolas,'DejaVu Sans Mono',monospace" font-size="12" fill="#9a8fc0">21.8%</text>
+<circle cx="493" cy="150" r="4" fill="#ff69b4"/>
+<text x="506" y="154" font-family="'Cascadia Mono','SF Mono',Consolas,'DejaVu Sans Mono',monospace" font-size="13" fill="#e9ddff">Python</text>
+<text x="658" y="154" text-anchor="end" font-family="'Cascadia Mono','SF Mono',Consolas,'DejaVu Sans Mono',monospace" font-size="12" fill="#9a8fc0">15.9%</text>
+<circle cx="683" cy="150" r="4" fill="#a78bfa"/>
+<text x="696" y="154" font-family="'Cascadia Mono','SF Mono',Consolas,'DejaVu Sans Mono',monospace" font-size="13" fill="#e9ddff">HTML</text>
+<text x="848" y="154" text-anchor="end" font-family="'Cascadia Mono','SF Mono',Consolas,'DejaVu Sans Mono',monospace" font-size="12" fill="#9a8fc0">2.0%</text>
+<circle cx="493" cy="184" r="4" fill="#4c2a85"/>
+<text x="506" y="188" font-family="'Cascadia Mono','SF Mono',Consolas,'DejaVu Sans Mono',monospace" font-size="13" fill="#e9ddff">Batchfile</text>
+<text x="658" y="188" text-anchor="end" font-family="'Cascadia Mono','SF Mono',Consolas,'DejaVu Sans Mono',monospace" font-size="12" fill="#9a8fc0">0.0%</text>
+</svg>
